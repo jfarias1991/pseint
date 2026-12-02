@@ -1,0 +1,12 @@
+La sucesión de Fibonacci es una secuencia infinita de números donde cada término se obtiene sumando los dos anteriores, comenzando habitualmente con 0 y 1 (o 1 y 1): 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55....
+
+Regla de formación y origen
+
+• Fórmula recursiva: F(n) = F(n-1) + F(n-2), con valores iniciales como F(0) = 0 y F(1) = 1.
+• Origen: Fue descrita en Europa por Leonardo de Pisa (Fibonacci) en su obra Liber Abaci (1202) a través de un problema sobre la reproducción de conejos, aunque ya era conocida antes en la matemática india.
+
+Propiedades y aplicaciones
+
+• Número áureo (Φ): Al dividir un término de la sucesión entre el anterior, el cociente se aproxima progresivamente a ≈ 1,61803 (por ejemplo, 55 ÷ 34 ≈ 1,618).
+• Naturaleza y diseño: Aparece en patrones de crecimiento vegetal (pétalos, semillas, piñas), espirales asociadas a cuadrados de lados proporcionales a la serie y composiciones en arte o arquitectura.
+• Informática y finanzas: Se utiliza para estudiar algoritmos recursivos o iterativos y como referencia de retrocesos y extensiones en análisis técnico de mercados

@@ -1,0 +1,37 @@
+El algoritmo funciona correctamente para intercambiar los valores de dos números enteros usando una variable temporal (aux).
+
+Cómo funciona el intercambio
+
+• aux <- a: Guarda el valor original de a para no perderlo al sobrescribir a.
+• a <- b: Copia el valor de b dentro de a.
+• b <- aux: Asigna a b el valor original de a que estaba guardado en aux.
+
+Pseudocódigo limpio (estilo PSeInt)
+
+Se recomienda usar <- para asignaciones en PSeInt y evitar espacios innecesarios al final de las cadenas:
+text
+Algoritmo ejercicio7
+	// Ingresar dos números, almacenarlos en variables e intercambiar su valor
+	Definir a, b, aux Como Entero
+	
+	// Cargar valores
+	Escribir "Ingrese el primer valor:"
+	Leer a
+	Escribir "Ingrese el segundo valor:"
+	Leer b
+	
+	// Mostrar valores originales
+	Escribir "Valores originales:"
+	Escribir "a: ", a
+	Escribir "b: ", b
+	
+	// Intercambiar valores
+	aux <- a
+	a <- b
+	b <- aux
+	
+	// Mostrar valores intercambiados
+	Escribir "Valores intercambiados:"
+	Escribir "a: ", a
+	Escribir "b: ", b
+FinAlgoritmo

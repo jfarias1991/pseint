@@ -1,0 +1,29 @@
+Algoritmo ejercicio28
+	// contar y mostrar cuántos números negativos introduce el usuario
+	
+	Definir n, i, num, contador Como Entero;
+	Definir listaNegativos Como Caracter;
+	
+	contador = 0;
+	listaNegativos = "";
+	
+	Escribir "¿Cuántos números vas a ingresar?: ";
+	Leer n;
+	
+	Para i = 1 Hasta n Hacer
+		Escribir "Introduce el número ", i, ": ";
+		Leer num;
+		
+		Si num < 0 Entonces
+			contador = contador + 1;
+			// Convierte el número a texto y lo añade a la lista
+			listaNegativos = listaNegativos + ConvertirATexto(num) + " ";
+		FinSi
+	FinPara
+	
+	Escribir "Se ingresaron ", contador, " números negativos.";
+	
+	Si contador > 0 Entonces
+		Escribir "Los números negativos fueron: ", listaNegativos;
+	FinSi
+FinAlgoritmo

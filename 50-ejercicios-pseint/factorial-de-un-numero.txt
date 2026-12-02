@@ -1,0 +1,39 @@
+El factorial de un número entero positivo \(n\) se escribe como \(n!\) y es el resultado de multiplicar todos los números enteros positivos desde \(1\) hasta \(n\).
+
+Ejemplos de cálculo
+
+• \(3! = 3 \times 2 \times 1 = 6\)
+• \(4! = 4 \times 3 \times 2 \times 1 = 24\)
+• \(5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\)
+
+Casos especiales y propiedades
+
+• Cero factorial: Por convención matemática, \(0! = 1\).
+• Uno factorial: \(1! = 1\).
+• Recurrencia: Cualquier factorial se puede expresar como \(n! = n \times (n-1)!\). Por ejemplo, \(5! = 5 \times 4!\).
+
+¿Para qué se usa?
+
+Se utiliza principalmente en combinatoria y probabilidad para calcular de cuántas maneras distintas se pueden ordenar o agrupar elementos. Por ejemplo, \(4! = 24\) indica las formas diferentes de ordenar \(4\) objetos en fila.
+
+Algoritmo ejercicio26
+	// calcular el factorial de un numero
+	// Explicación:
+	// 5! = 5 x 4 x 3 x 2 x 1 = 120
+	// 0! = 1
+	
+	Definir n, i, factorial Como Entero;
+	
+	Escribir "Introduce un número no negativo: ";
+	Leer n;
+	
+	Si n < 0 Entonces
+		Escribir "El factorial no está definido para números negativos.";
+	SiNo
+		factorial = 1;
+		Para i = 1 Hasta n Con Paso 1 Hacer
+			factorial = factorial * i;
+		FinPara
+		Escribir "El factorial de ", n, " es: ", factorial;
+	FinSi
+FinAlgoritmo

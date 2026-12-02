@@ -1,0 +1,15 @@
+Algoritmo ejercicio32
+	// Cargar un vector con 10 números aleatorios (1 al 10) y luego mostrar cada uno con su cuadrado
+	Definir num, i Como Entero
+	Dimension num[10]
+	
+	// 1. Cargar el vector
+	Para i <- 1 Hasta 10 Hacer
+		num[i] <- Azar(10) + 1
+	Fin Para
+	
+	// 2. Mostrar elementos y su cuadrado
+	Para i <- 1 Hasta 10 Hacer
+		Escribir "Posición [", i, "] -> Número: ", num[i], " | Cuadrado: ", num[i] ^ 2
+	Fin Para
+FinAlgoritmo
