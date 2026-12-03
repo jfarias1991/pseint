@@ -20,7 +20,6 @@ Algoritmo cajero
 	Repetir
 		
 		Escribir "Indiquenos la opcion que desea ejecutar.";
-	
 		Escribir "1. Consultar saldo.";
 		Escribir "2. Depositar dinero.";
 		Escribir "3. Retirar dinero.";
