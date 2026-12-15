@@ -1,0 +1,20 @@
+Enunciado: Determinar si un carácter es vocal o consonante
+
+Desarrolle un algoritmo que solicite al usuario ingresar un único carácter y determine si corresponde a una vocal, una consonante, un dígito numérico o un símbolo especial.
+
+El algoritmo debe realizar las siguientes validaciones y clasificaciones:
+Verificar que el usuario haya ingresado exactamente un carácter. listo
+Si ingresa una palabra, una cadena de varios caracteres o deja la entrada vacía, mostrar un mensaje de error. listo
+Convertir el carácter ingresado a minúscula para facilitar las comparaciones, independientemente de si el usuario escribe una letra mayúscula o minúscula.listo
+Comprobar si el carácter pertenece al alfabeto inglés (de la a a la z).listo
+Si no es una letra, determinar si corresponde a un dígito numérico (del 0 al 9) o a un símbolo o signo especial.
+Si es una letra, determinar si corresponde a una vocal (a, e, i, o, u) o a una consonante.
+Restricciones:
+Utilizar variables de tipo carácter.
+Utilizar estructuras condicionales Si, SiNo anidadas.
+Utilizar el operador lógico Y para validar rangos de caracteres.
+Utilizar el operador lógico O para identificar las vocales.
+Utilizar el operador lógico NO para invertir una condición.
+Utilizar las funciones Longitud() y Minusculas() de PSeInt.
+Objetivo de aprendizaje: Practicar el manejo de variables de tipo carácter, validación de entradas, funciones de cadenas de texto, operadores lógicos y estructuras condicionales anidadas.
+

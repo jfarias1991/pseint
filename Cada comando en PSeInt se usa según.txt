@@ -1,0 +1,106 @@
+Cada comando en PSeInt se usa según el rol que cumple en el algoritmo: declarar memoria, recibir/mostrar datos, guardar cálculos, tomar decisiones o repetir acciones.
+A continuación tienes cuándo usar cada uno con su sintaxis exacta y un ejemplo directo:
+
+1. Declaración y datos
+
+• Definir
+	• Cuándo usarlo: al inicio del algoritmo (o antes de usar una variable) para reservar espacio en memoria e indicar qué tipo de dato guardará (Entero, Real, Caracter, Logico). Es obligatorio cuando trabajas con perfiles estrictos o buenas prácticas.
+	• Ejemplo:text
+Definir edad Como Entero
+Definir nombre Como Caracter
+Usa el código con precaución.
+• Asignar (<-)
+	• Cuándo usarlo: para guardar un valor fijo, el resultado de una operación matemática o el valor de otra variable dentro de una variable.
+	• Ejemplo:text
+Definir total Como Real
+total <- 1500 * 1.19
+Usa el código con precaución.
+• Dimension
+	• Cuándo usarlo: cuando necesitas guardar varios datos del mismo tipo bajo un solo nombre (un arreglo o vector/matriz) y ya sabes su tamaño máximo.
+	• Ejemplo:text
+Definir notas Como Real
+Dimension notas[3]
+notas[1] <- 6.5
+notas[2] <- 5.8
+notas[3] <- 7.0
+Usa el código con precaución.
+
+2. Entrada y salida
+
+• Escribir
+	• Cuándo usarlo: para mostrar textos fijos (entre comillas) o el valor de variables/expresiones en pantalla. Úsalo justo antes de Leer para pedir un dato con claridad.
+	• Ejemplo:text
+Definir ciudad Como Caracter
+ciudad <- "Santiago"
+Escribir "Tu ciudad es: ", ciudad
+Usa el código con precaución.
+• Leer
+	• Cuándo usarlo: cuando el programa debe pausarse y esperar a que el usuario escriba un dato por teclado para guardarlo en una variable.
+	• Ejemplo:text
+Definir num1 Como Entero
+Escribir "Ingresa un número entero:"
+Leer num1
+Usa el código con precaución.
+
+3. Condicionales (tomar decisiones)
+
+• Si - Entonces - SiNo
+	• Cuándo usarlo: cuando necesitas evaluar una condición lógica (>, <, =, Y, O, NO) y ejecutar un bloque u otro según sea verdadera o falsa.
+	• Ejemplo:text
+Definir nota Como Real
+Leer nota
+Si nota >= 4.0 Entonces
+    Escribir "Aprobado"
+SiNo
+    Escribir "Reprobado"
+FinSi
+Usa el código con precaución.
+• Segun
+	• Cuándo usarlo: cuando una variable numérica (o expresión entera) tiene varios valores exactos posibles (como un menú de opciones 1, 2, 3...) y quieres evitar muchos Si - Entonces anidados. Usa De Otro Modo para cualquier valor no contemplado.
+	• Ejemplo:text
+Definir opcion Como Entero
+Leer opcion
+Segun opcion Hacer
+    1: Escribir "Ver saldo"
+    2: Escribir "Transferir"
+    3: Escribir "Salir"
+    De Otro Modo: Escribir "Opción inválida"
+FinSegun
+Usa el código con precaución.
+
+4. Ciclos o bucles (repetir acciones)
+
+• Para
+	• Cuándo usarlo: cuando sabes de antemano cuántas veces se repetirá el ciclo (tienes un valor inicial, un valor final y un incremento o Paso).
+	• Ejemplo:text
+Definir i Como Entero
+Para i <- 1 Hasta 5 Con Paso 1 Hacer
+    Escribir "Repetición número: ", i
+FinPara
+Usa el código con precaución.
+• Mientras
+	• Cuándo usarlo: cuando no sabes cuántas veces se repetirá el ciclo y la condición debe revisarse antes de entrar cada vez. Si la condición es falsa desde el inicio, no se ejecuta ni una vez.
+	• Ejemplo:text
+Definir clave Como Caracter
+clave <- ""
+Mientras clave <> "1234" Hacer
+    Escribir "Escribe la clave:"
+    Leer clave
+FinMientras
+Usa el código con precaución.
+• Repetir - Hasta Que
+	• Cuándo usarlo: cuando necesitas que el bloque de código se ejecute al menos una vez y luego se repita hasta que se cumpla una condición de salida.
+	• Ejemplo:text
+Definir numero Como Entero
+Repetir
+    Escribir "Ingresa un número positivo:"
+    Leer numero
+Hasta Que numero > 0
+Usa el código con precaución.
+
+Regla rápida para no equivocarte
+
+• ¿Cuántas repeticiones exactas? -> Para.
+• ¿Depende de una condición previa y puede no ejecutarse? -> Mientras.
+• ¿Debe ejecutarse sí o sí al menos 1 vez? -> Repetir - Hasta Que.
+• ¿Menú con números fijos? -> Segun. ¿Cualquier comparación o rango? -> Si - Entonces.

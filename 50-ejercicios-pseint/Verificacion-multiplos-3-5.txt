@@ -1,0 +1,19 @@
+Enunciado: Verificación de múltiplos de 3 y 5
+
+Desarrolle un algoritmo que solicite al usuario ingresar un número entero, positivo, negativo o cero, y determine si dicho número es divisible exactamente entre 3, entre 5, entre ambos o entre ninguno.
+
+El algoritmo debe evaluar las siguientes condiciones:
+Si el número es cero, informar que es divisible exactamente entre 3 y 5.
+Si es divisible entre 3 y 5 simultáneamente, indicar que es múltiplo de ambos.
+Si es divisible únicamente entre 3, informar que no es múltiplo de 5.
+Si es divisible únicamente entre 5, informar que no es múltiplo de 3.
+Si no es divisible entre ninguno de los dos, indicarlo al usuario.
+Además, el algoritmo debe mostrar los resultados de las operaciones, incluyendo los cocientes cuando la división sea exacta y los residuos obtenidos mediante el operador MOD cuando corresponda.
+
+Restricciones:
+Utilizar una variable de tipo entero.
+Permitir números positivos, negativos y cero.
+Utilizar estructuras condicionales Si, SiNo anidadas.
+Utilizar el operador lógico Y para comprobar la divisibilidad simultánea.
+Utilizar el operador MOD para determinar si una división es exacta.
+Objetivo de aprendizaje: Practicar el uso de estructuras condicionales anidadas, operadores aritméticos (MOD y división) y operadores lógicos en PSeInt.
