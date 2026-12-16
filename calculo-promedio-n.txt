@@ -1,0 +1,26 @@
+Enunciado: Cálculo del promedio de N números
+Desarrolle un algoritmo que permita calcular la media aritmética (promedio) de una cantidad determinada de números ingresados por el usuario.
+
+Inicialmente, el algoritmo deberá solicitar cuántos números desea ingresar. Posteriormente, mediante una estructura repetitiva, deberá solicitar cada uno de los valores, acumularlos en una variable y, una vez finalizado el ingreso de datos, calcular el promedio dividiendo la suma total entre la cantidad de números ingresados.
+
+Requisitos:
+Solicitar al usuario la cantidad de números que desea ingresar.
+Validar que la cantidad de números ingresados sea mayor que cero.
+Utilizar un ciclo repetitivo para solicitar cada número individualmente.
+Acumular todos los valores ingresados en una variable llamada suma.
+Una vez finalizado el ciclo, calcular la media aritmética.
+Mostrar la suma total de los números y el promedio obtenido.
+Si no cumple esta condición, mostrar un mensaje de error.
+
+Restricciones de programación:
+Utilizar variables de tipo Entero y Real, según corresponda. listo
+Utilizar la estructura repetitiva Para.
+Utilizar una variable acumuladora inicializada en cero. listo
+Utilizar operadores aritméticos para realizar la suma y la división. listo
+Utilizar una estructura condicional Si, SiNo para validar la cantidad de datos.
+Evitar realizar divisiones entre cero.
+Objetivo de aprendizaje: Comprender el funcionamiento de los ciclos repetitivos, el uso de variables contadoras y acumuladoras, la lectura de múltiples datos y la aplicación de operaciones aritméticas para calcular la media de un conjunto de valores.
+
+media aritmética
+La media aritmética (también llamada promedio) es el valor que se obtiene al sumar todos los datos de un conjunto y dividir ese resultado entre la cantidad total de datos.
+Fórmula$$\bar{x} = \frac{x_1 + x_2 + x_3 + \dots + x_n}{n}$$$\bar{x}$: media aritmética o promedio.$x_1, x_2, \dots, x_n$: cada uno de los valores ingresados.$n$: cantidad total de valores.Ejemplo prácticoSi un estudiante tiene las notas 15, 18 y 12:Suma: $15 + 18 + 12 = 45$División entre la cantidad de notas (3): $\frac{45}{3} = 15$La media aritmética es 15.
